@@ -57,12 +57,6 @@ step.
 -   Beginner-friendly cybersecurity labs
 -   Lab notes and lessons learned
 
-## My Learning Log
-
-  Date       Topic       What I learned
-  ---------- ----------- ---------------------
-  Add date   Add topic   Add a short summary
-
 ## Projects and Practice
 
 I will add project folders, notes, screenshots (where safe), and lab
